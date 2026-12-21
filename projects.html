@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details | Abhishek Ashokan</title>
+
+    <!-- Same stylesheet as the main portfolio, plus extra styles only for this page -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="projects.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">Abhishek Ashokan</h2>
+            <ul class="nav-links">
+                <li><a href="index.html">← Back to Portfolio</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-intro">
+        <h1>Project Details</h1>
+        <p>A closer look at my prototypes, my contribution, and the results.</p>
+        <div class="jump-links">
+            <a href="#bicopter">Major Project: Bicopter</a>
+            <a href="#function-generator">Function Generator &amp; DSO</a>
+            <a href="#risc-processor">8-Bit RISC Processor</a>
+            <a href="#battery-charger">Li-ion Charger</a>
+            <a href="#ev-cooling">EV Battery Cooling</a>
+            <a href="#multi-trainer">Multi-Trainer Kit</a>
+        </div>
+    </section>
+
+    <!-- ========== MAJOR PROJECT ========== -->
+    <section id="bicopter" class="detail">
+        <span class="badge">Major Project · In Progress</span>
+        <h2>Dual-Motor Non-Vectored Tail-Sitter Bicopter</h2>
+        <div class="card">
+            <h3>Overview</h3>
+            <p>
+                Our major project is a tail-sitter bicopter with two fixed (non-vectored)
+                motors. It takes off and lands vertically on its tail, and is being developed
+                step by step from the first prototype to stable flight. The project is
+                currently ongoing.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Project Progress</h3>
+            <ul>
+                <li>First prototype built and tested</li>
+                <li>First flight completed</li>
+                <li>Currently improving stability and control</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>My Contribution</h3>
+            <ul>
+                <li>Add your role in the airframe and motor setup here</li>
+                <li>Add your work on the flight controller and tuning here</li>
+                <li>Add your work on testing and debugging here</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Technologies Used</h3>
+            <div class="tags">
+                <span>Flight Controller</span><span>BLDC Motors</span><span>ESC</span><span>Embedded Systems</span><span>UAV</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Videos</h3>
+            <div class="videos">
+                <figure>
+                    <video controls preload="metadata" playsinline>
+                        <source src="videos/bicopter-first-prototype.mp4" type="video/mp4">
+                    </video>
+                    <figcaption>First Prototype</figcaption>
+                </figure>
+                <figure>
+                    <video controls preload="metadata" playsinline>
+                        <source src="videos/bicopter-first-flight.mp4" type="video/mp4">
+                    </video>
+                    <figcaption>First Flight</figcaption>
+                </figure>
+                <figure>
+                    <video controls preload="metadata" playsinline>
+                        <source src="videos/bicopter-current-work.mp4" type="video/mp4">
+                    </video>
+                    <figcaption>Current Work</figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Prototype Gallery</h3>
+            <div class="gallery">
+                <img src="images/projects/bicopter-1.jpg" alt="Bicopter first prototype">
+                <img src="images/projects/bicopter-2.jpg" alt="Bicopter airframe and motors">
+                <img src="images/projects/bicopter-3.jpg" alt="Bicopter during testing">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECT 1 ========== -->
+    <section id="function-generator" class="detail">
+        <h2>Dual-Channel Function Generator with Wireless DSO</h2>
+        <div class="card">
+            <h3>Overview</h3>
+            <p>
+                A portable test and measurement system based on the ESP32 and Direct Digital
+                Synthesis (DDS). It produces two independent output channels with adjustable
+                frequency and multiple waveforms, and includes a wireless dual-channel
+                oscilloscope built around the Raspberry Pi Pico.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>My Contribution</h3>
+            <ul>
+                <li>Designed the DDS-based signal generation for dual-channel output</li>
+                <li>Implemented sine, square, triangle and arbitrary waveforms</li>
+                <li>Developed Normal Mode and Sweep Mode</li>
+                <li>Integrated the wireless DSO for real-time waveform viewing</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Technologies Used</h3>
+            <div class="tags">
+                <span>ESP32</span><span>Raspberry Pi Pico</span><span>DDS</span><span>Embedded C</span><span>Wireless</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Demo Video</h3>
+            <div class="videos">
+                <figure>
+                    <video controls preload="metadata" playsinline>
+                        <source src="videos/function-generator-demo.mp4" type="video/mp4">
+                    </video>
+                    <figcaption>Working demonstration</figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Prototype Gallery</h3>
+            <div class="gallery">
+                <img src="images/projects/function-generator-1.jpg" alt="Function generator prototype">
+                <img src="images/projects/function-generator-2.jpg" alt="Function generator output waveform">
+                <img src="images/projects/function-generator-3.jpg" alt="Wireless DSO display">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECT 2 ========== -->
+    <section id="risc-processor" class="detail">
+        <h2>Design of an 8-Bit RISC Processor</h2>
+        <div class="card">
+            <h3>Overview</h3>
+            <p>
+                An 8-bit RISC processor designed in Verilog HDL for the Digital System Design
+                course, including the ALU, registers, program counter, instruction decoder
+                and control unit.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>My Contribution</h3>
+            <ul>
+                <li>Designed and coded the ALU, register file and program counter</li>
+                <li>Built the instruction decoder and control unit</li>
+                <li>Verified instruction execution through simulation</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Technologies Used</h3>
+            <div class="tags">
+                <span>Verilog HDL</span><span>Xilinx Vivado</span><span>FPGA</span><span>Digital Design</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Simulation &amp; Design Gallery</h3>
+            <div class="gallery">
+                <img src="images/projects/risc-1.jpg" alt="RISC processor block diagram">
+                <img src="images/projects/risc-2.jpg" alt="Simulation waveform">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECT 3 ========== -->
+    <section id="battery-charger" class="detail">
+        <h2>Lithium-Ion Battery Charger and Charge Level Indicator</h2>
+        <div class="card">
+            <h3>Overview</h3>
+            <p>
+                A charger and battery monitor for a 3.7V lithium-ion cell using LM358 and
+                LM324 op-amps, with automatic cut-off at full charge and a multi-level LED
+                charge indicator.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>My Contribution</h3>
+            <ul>
+                <li>Designed the comparator-based over-charge cut-off circuit</li>
+                <li>Built the multi-level LED indicator using voltage level detection</li>
+                <li>Assembled, tested and debugged the hardware prototype</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Technologies Used</h3>
+            <div class="tags">
+                <span>LM358</span><span>LM324</span><span>Comparators</span><span>Circuit Simulation</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Prototype Gallery</h3>
+            <div class="gallery">
+                <img src="images/projects/battery-charger-1.jpg" alt="Battery charger circuit">
+                <img src="images/projects/battery-charger-2.jpg" alt="LED charge indicator">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECT 4 ========== -->
+    <section id="ev-cooling" class="detail">
+        <h2>Hybrid EV Battery Cooling System (Air + Liquid)</h2>
+        <div class="card">
+            <h3>Overview</h3>
+            <p>
+                An IoT-based thermal management system for a 4S4P lithium-ion battery pack,
+                combining air and liquid cooling to improve safety, efficiency and lifespan,
+                with remote monitoring through a dashboard.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>My Contribution</h3>
+            <ul>
+                <li>Designed a custom battery holder with liquid cooling channels</li>
+                <li>Implemented real-time temperature monitoring with the ESP32</li>
+                <li>Programmed automatic activation of the cooling mechanisms</li>
+                <li>Set up the IoT dashboard for remote monitoring</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Technologies Used</h3>
+            <div class="tags">
+                <span>ESP32</span><span>IoT Dashboard</span><span>Temperature Sensors</span><span>Battery Management</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Prototype Gallery</h3>
+            <div class="gallery">
+                <img src="images/projects/ev-cooling-1.jpg" alt="Battery pack with cooling channels">
+                <img src="images/projects/ev-cooling-2.jpg" alt="Cooling system setup">
+                <img src="images/projects/ev-cooling-3.jpg" alt="IoT dashboard">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECT 5 ========== -->
+    <section id="multi-trainer" class="detail">
+        <h2>Multi-Trainer Kit for Electronics Development and Testing</h2>
+        <div class="card">
+            <h3>Overview</h3>
+            <p>
+                A compact ATmega328P-based platform that combines an IC Tester, Component
+                Tester, single-channel DSO, dual-channel function generator, voltmeter,
+                ammeter and digital multimeter in one low-cost device.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>My Contribution</h3>
+            <ul>
+                <li>Integrated multiple instruments into a single compact design</li>
+                <li>Developed the firmware for each measurement and test mode</li>
+                <li>Tested and calibrated the kit for learning and troubleshooting use</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Technologies Used</h3>
+            <div class="tags">
+                <span>ATmega328P</span><span>Embedded C</span><span>PCB Design</span><span>Hardware Debugging</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Prototype Gallery</h3>
+            <div class="gallery">
+                <img src="images/projects/multi-trainer-1.jpg" alt="Multi-trainer kit">
+                <img src="images/projects/multi-trainer-2.jpg" alt="Kit displaying a measurement">
+                <img src="images/projects/multi-trainer-3.jpg" alt="PCB of the kit">
+            </div>
+        </div>
+    </section>
+
+    <section class="back-row">
+        <a href="index.html#projects" class="btn">← Back to Portfolio</a>
+    </section>
+
+    <footer>
+        <p>© 2026 Abhishek Ashokan | Electronics &amp; Communication Engineering</p>
+    </footer>
+
+    <!-- Click-to-enlarge viewer for gallery images -->
+    <div class="lightbox" id="lightbox"><img src="" alt=""></div>
+
+    <script src="projects.js"></script>
+</body>
+
+</html>
