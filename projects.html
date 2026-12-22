@@ -32,10 +32,10 @@
         <div class="jump-links">
             <a href="#bicopter">Major Project: Bicopter</a>
             <a href="#function-generator">Function Generator &amp; DSO</a>
-            <a href="#risc-processor">8-Bit RISC Processor</a>
-            <a href="#battery-charger">Li-ion Charger</a>
-            <a href="#ev-cooling">EV Battery Cooling</a>
             <a href="#multi-trainer">Multi-Trainer Kit</a>
+            <a href="#battery-charger">Li-ion Charger</a>
+            <a href="#risc-processor">8-Bit RISC Processor</a>
+            <a href="#ev-cooling">EV Battery Cooling</a>
         </div>
     </section>
 
@@ -79,25 +79,13 @@
         </div>
 
         <div class="card">
-            <h3>Videos</h3>
+            <h3>Video</h3>
             <div class="videos">
                 <figure>
                     <video controls preload="metadata" playsinline>
                         <source src="videos/bicopter-first-prototype.mp4" type="video/mp4">
                     </video>
                     <figcaption>First Prototype</figcaption>
-                </figure>
-                <figure>
-                    <video controls preload="metadata" playsinline>
-                        <source src="videos/bicopter-first-flight.mp4" type="video/mp4">
-                    </video>
-                    <figcaption>First Flight</figcaption>
-                </figure>
-                <figure>
-                    <video controls preload="metadata" playsinline>
-                        <source src="videos/bicopter-current-work.mp4" type="video/mp4">
-                    </video>
-                    <figcaption>Current Work</figcaption>
                 </figure>
             </div>
         </div>
@@ -164,39 +152,40 @@
         </div>
     </section>
 
-    <!-- ========== PROJECT 2 ========== -->
-    <section id="risc-processor" class="detail">
-        <h2>Design of an 8-Bit RISC Processor</h2>
+    <!-- ========== PROJECT 5 ========== -->
+    <section id="multi-trainer" class="detail">
+        <h2>Multi-Trainer Kit for Electronics Development and Testing</h2>
         <div class="card">
             <h3>Overview</h3>
             <p>
-                An 8-bit RISC processor designed in Verilog HDL for the Digital System Design
-                course, including the ALU, registers, program counter, instruction decoder
-                and control unit.
+                A compact ATmega328P-based platform that combines an IC Tester, Component
+                Tester, single-channel DSO, dual-channel function generator, voltmeter,
+                ammeter and digital multimeter in one low-cost device.
             </p>
         </div>
 
         <div class="card">
             <h3>My Contribution</h3>
             <ul>
-                <li>Designed and coded the ALU, register file and program counter</li>
-                <li>Built the instruction decoder and control unit</li>
-                <li>Verified instruction execution through simulation</li>
+                <li>Integrated multiple instruments into a single compact design</li>
+                <li>Developed the firmware for each measurement and test mode</li>
+                <li>Tested and calibrated the kit for learning and troubleshooting use</li>
             </ul>
         </div>
 
         <div class="card">
             <h3>Technologies Used</h3>
             <div class="tags">
-                <span>Verilog HDL</span><span>Xilinx Vivado</span><span>FPGA</span><span>Digital Design</span>
+                <span>ATmega328P</span><span>Embedded C</span><span>PCB Design</span><span>Hardware Debugging</span>
             </div>
         </div>
 
         <div class="card">
-            <h3>Simulation &amp; Design Gallery</h3>
+            <h3>Prototype Gallery</h3>
             <div class="gallery">
-                <img src="images/projects/risc-1.jpg" alt="RISC processor block diagram">
-                <img src="images/projects/risc-2.jpg" alt="Simulation waveform">
+                <img src="images/projects/multi-trainer-1.jpg" alt="Multi-trainer kit">
+                <img src="images/projects/multi-trainer-2.jpg" alt="Kit displaying a measurement">
+                <img src="images/projects/multi-trainer-3.jpg" alt="PCB of the kit">
             </div>
         </div>
     </section>
@@ -238,6 +227,43 @@
         </div>
     </section>
 
+    <!-- ========== PROJECT 2 ========== -->
+    <section id="risc-processor" class="detail">
+        <h2>Design of an 8-Bit RISC Processor</h2>
+        <div class="card">
+            <h3>Overview</h3>
+            <p>
+                An 8-bit RISC processor designed in Verilog HDL for the Digital System Design
+                course, including the ALU, registers, program counter, instruction decoder
+                and control unit.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>My Contribution</h3>
+            <ul>
+                <li>Designed and coded the ALU, register file and program counter</li>
+                <li>Built the instruction decoder and control unit</li>
+                <li>Verified instruction execution through simulation</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Technologies Used</h3>
+            <div class="tags">
+                <span>Verilog HDL</span><span>Xilinx Vivado</span><span>FPGA</span><span>Digital Design</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Simulation &amp; Design Gallery</h3>
+            <div class="gallery">
+                <img src="images/projects/risc-1.jpg" alt="RISC processor block diagram">
+                <img src="images/projects/risc-2.jpg" alt="Simulation waveform">
+            </div>
+        </div>
+    </section>
+
     <!-- ========== PROJECT 4 ========== -->
     <section id="ev-cooling" class="detail">
         <h2>Hybrid EV Battery Cooling System (Air + Liquid)</h2>
@@ -272,45 +298,6 @@
             <div class="gallery">
                 <img src="images/projects/ev-cooling-1.jpg" alt="Battery pack with cooling channels">
                 <img src="images/projects/ev-cooling-2.jpg" alt="Cooling system setup">
-                <img src="images/projects/ev-cooling-3.jpg" alt="IoT dashboard">
-            </div>
-        </div>
-    </section>
-
-    <!-- ========== PROJECT 5 ========== -->
-    <section id="multi-trainer" class="detail">
-        <h2>Multi-Trainer Kit for Electronics Development and Testing</h2>
-        <div class="card">
-            <h3>Overview</h3>
-            <p>
-                A compact ATmega328P-based platform that combines an IC Tester, Component
-                Tester, single-channel DSO, dual-channel function generator, voltmeter,
-                ammeter and digital multimeter in one low-cost device.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>My Contribution</h3>
-            <ul>
-                <li>Integrated multiple instruments into a single compact design</li>
-                <li>Developed the firmware for each measurement and test mode</li>
-                <li>Tested and calibrated the kit for learning and troubleshooting use</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h3>Technologies Used</h3>
-            <div class="tags">
-                <span>ATmega328P</span><span>Embedded C</span><span>PCB Design</span><span>Hardware Debugging</span>
-            </div>
-        </div>
-
-        <div class="card">
-            <h3>Prototype Gallery</h3>
-            <div class="gallery">
-                <img src="images/projects/multi-trainer-1.jpg" alt="Multi-trainer kit">
-                <img src="images/projects/multi-trainer-2.jpg" alt="Kit displaying a measurement">
-                <img src="images/projects/multi-trainer-3.jpg" alt="PCB of the kit">
             </div>
         </div>
     </section>
