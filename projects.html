@@ -46,10 +46,7 @@
         <div class="card">
             <h3>Overview</h3>
             <p>
-                Our major project is a tail-sitter bicopter with two fixed (non-vectored)
-                motors. It takes off and lands vertically on its tail, and is being developed
-                step by step from the first prototype to stable flight. The project is
-                currently ongoing.
+                The Dual-Motor Non-Vectored Tail-Sitter Bicopter is a VTOL (Vertical Take-Off and Landing) aircraft. It takes off vertically from its tail, performs a transition into forward flight, and then cruises like a conventional fixed-wing aircraft. For landing, it transitions back and touches down vertically on its tail. It uses two fixed motors with no tilting mechanism (non-vectored), which keeps the mechanical design simple. The first prototype airframe was built from 5 mm Depron foam sheet. This is our ongoing major project.
             </p>
         </div>
 
@@ -65,16 +62,17 @@
         <div class="card">
             <h3>My Contribution</h3>
             <ul>
-                <li>Add your role in the airframe and motor setup here</li>
-                <li>Add your work on the flight controller and tuning here</li>
-                <li>Add your work on testing and debugging here</li>
+                <li>Configured the autopilot (flight controller) for the VTOL platform</li>
+                <li>Performed all aircraft calibrations required for safe and stable operation</li>
+                <li>Carried out the assembly and fixing of components inside the airframe</li>
+                <li>Supported testing of the first prototype, built from 5 mm Depron foam sheet</li>
             </ul>
         </div>
 
         <div class="card">
             <h3>Technologies Used</h3>
             <div class="tags">
-                <span>Flight Controller</span><span>BLDC Motors</span><span>ESC</span><span>Embedded Systems</span><span>UAV</span>
+                <span>VTOL</span><span>Tail-Sitter</span><span>Autopilot Configuration</span><span>Sensor Calibration</span><span>UAV</span>
             </div>
         </div>
 
@@ -106,27 +104,24 @@
         <div class="card">
             <h3>Overview</h3>
             <p>
-                A portable test and measurement system based on the ESP32 and Direct Digital
-                Synthesis (DDS). It produces two independent output channels with adjustable
-                frequency and multiple waveforms, and includes a wireless dual-channel
-                oscilloscope built around the Raspberry Pi Pico.
+                A portable dual-channel function generator based on Direct Digital Synthesis (DDS), paired with a wireless dual-channel Digital Storage Oscilloscope (DSO). The function generator produces two independent output channels with adjustable frequency, multiple waveform types, and Normal and Sweep modes. The wireless DSO was developed by my teammates as part of the same system.
             </p>
         </div>
 
         <div class="card">
             <h3>My Contribution</h3>
             <ul>
-                <li>Designed the DDS-based signal generation for dual-channel output</li>
-                <li>Implemented sine, square, triangle and arbitrary waveforms</li>
-                <li>Developed Normal Mode and Sweep Mode</li>
-                <li>Integrated the wireless DSO for real-time waveform viewing</li>
+                <li>Developed the dual-channel function generator using a DDS module</li>
+                <li>Used an ESP32 to control the DDS module, switches and rotary encoder</li>
+                <li>Used an Arduino to drive the SPI display and read the amplitude potentiometer on an analog pin</li>
+                <li>Wrote all the firmware for the function generator</li>
             </ul>
         </div>
 
         <div class="card">
             <h3>Technologies Used</h3>
             <div class="tags">
-                <span>ESP32</span><span>Raspberry Pi Pico</span><span>DDS</span><span>Embedded C</span><span>Wireless</span>
+                <span>ESP32</span><span>Arduino</span><span>DDS Module</span><span>SPI Display</span><span>Rotary Encoder</span><span>Embedded C</span>
             </div>
         </div>
 
@@ -158,25 +153,24 @@
         <div class="card">
             <h3>Overview</h3>
             <p>
-                A compact ATmega328P-based platform that combines an IC Tester, Component
-                Tester, single-channel DSO, dual-channel function generator, voltmeter,
-                ammeter and digital multimeter in one low-cost device.
+                A compact ATmega328P-based platform that combines an IC Tester, Component Tester, single-channel DSO, dual-channel function generator, voltmeter, ammeter and digital multimeter in one low-cost device. It is designed for electronics learning, circuit testing, troubleshooting and prototyping. The kit was built as a team project.
             </p>
         </div>
 
         <div class="card">
             <h3>My Contribution</h3>
             <ul>
-                <li>Integrated multiple instruments into a single compact design</li>
-                <li>Developed the firmware for each measurement and test mode</li>
-                <li>Tested and calibrated the kit for learning and troubleshooting use</li>
+                <li>Designed and built the IC Tester, my main contribution to the kit</li>
+                <li>Simulated the IC Tester in Proteus, designed the PCB in Altium Designer, and soldered the circuit on a zero PCB board</li>
+                <li>The tester checks logic gates, JK flip-flops and D flip-flops, the ICs most used in our labs, and reports which individual gates or flip-flops inside an IC are good or faulty</li>
+                <li>Helped with the assembly of components, as part of the team effort</li>
             </ul>
         </div>
 
         <div class="card">
             <h3>Technologies Used</h3>
             <div class="tags">
-                <span>ATmega328P</span><span>Embedded C</span><span>PCB Design</span><span>Hardware Debugging</span>
+                <span>ATmega328P</span><span>IC Tester</span><span>Proteus</span><span>Altium Designer</span><span>PCB Design</span><span>Soldering</span>
             </div>
         </div>
 
@@ -196,25 +190,23 @@
         <div class="card">
             <h3>Overview</h3>
             <p>
-                A charger and battery monitor for a 3.7V lithium-ion cell using LM358 and
-                LM324 op-amps, with automatic cut-off at full charge and a multi-level LED
-                charge indicator.
+                A charger and battery monitor for a 3.7V lithium-ion cell using LM358 and LM324 op-amps. It protects the battery with automatic cut-off at full charge and shows the charge level through a multi-level LED indicator.
             </p>
         </div>
 
         <div class="card">
             <h3>My Contribution</h3>
             <ul>
-                <li>Designed the comparator-based over-charge cut-off circuit</li>
-                <li>Built the multi-level LED indicator using voltage level detection</li>
-                <li>Assembled, tested and debugged the hardware prototype</li>
+                <li>Designed the auto cut-off circuit using an op-amp as a comparator</li>
+                <li>The comparator compares the battery voltage with a reference voltage; when the battery voltage rises above the reference, its output drives a transistor</li>
+                <li>The transistor then disconnects the battery from the power supply, preventing overcharging</li>
             </ul>
         </div>
 
         <div class="card">
             <h3>Technologies Used</h3>
             <div class="tags">
-                <span>LM358</span><span>LM324</span><span>Comparators</span><span>Circuit Simulation</span>
+                <span>LM358</span><span>LM324</span><span>Comparator</span><span>Transistor Switch</span><span>Battery Protection</span>
             </div>
         </div>
 
@@ -233,33 +225,31 @@
         <div class="card">
             <h3>Overview</h3>
             <p>
-                An 8-bit RISC processor designed in Verilog HDL for the Digital System Design
-                course, including the ALU, registers, program counter, instruction decoder
-                and control unit.
+                An 8-bit RISC processor with a 23-instruction set, designed in Verilog HDL for the Digital System Design course. It includes the ALU, registers, program counter, instruction decoder and control unit, and its operation was verified through simulation.
             </p>
         </div>
 
         <div class="card">
             <h3>My Contribution</h3>
             <ul>
-                <li>Designed and coded the ALU, register file and program counter</li>
-                <li>Built the instruction decoder and control unit</li>
-                <li>Verified instruction execution through simulation</li>
+                <li>Completed the entire project individually, from design to verification</li>
+                <li>Designed the 23-instruction set and all processor modules: ALU, registers, program counter, instruction decoder and control unit</li>
+                <li>Wrote the complete design in Verilog HDL</li>
+                <li>Simulated the processor and verified instruction execution from the output waveforms</li>
             </ul>
         </div>
 
         <div class="card">
             <h3>Technologies Used</h3>
             <div class="tags">
-                <span>Verilog HDL</span><span>Xilinx Vivado</span><span>FPGA</span><span>Digital Design</span>
+                <span>Verilog HDL</span><span>Processor Architecture</span><span>Digital Design</span><span>Simulation</span>
             </div>
         </div>
 
         <div class="card">
-            <h3>Simulation &amp; Design Gallery</h3>
+            <h3>Simulation Output</h3>
             <div class="gallery">
-                <img src="images/projects/risc-1.jpg" alt="RISC processor block diagram">
-                <img src="images/projects/risc-2.jpg" alt="Simulation waveform">
+                <img src="images/projects/risc-1.jpg" alt="Simulation output waveform">
             </div>
         </div>
     </section>
@@ -270,26 +260,23 @@
         <div class="card">
             <h3>Overview</h3>
             <p>
-                An IoT-based thermal management system for a 4S4P lithium-ion battery pack,
-                combining air and liquid cooling to improve safety, efficiency and lifespan,
-                with remote monitoring through a dashboard.
+                A hybrid air and liquid cooling system for a 4S4P lithium-ion EV battery pack, built for a national-level hackathon. It improves battery safety, efficiency and lifespan, with real-time temperature monitoring on an ESP32 and an IoT dashboard.
             </p>
         </div>
 
         <div class="card">
             <h3>My Contribution</h3>
             <ul>
-                <li>Designed a custom battery holder with liquid cooling channels</li>
-                <li>Implemented real-time temperature monitoring with the ESP32</li>
-                <li>Programmed automatic activation of the cooling mechanisms</li>
-                <li>Set up the IoT dashboard for remote monitoring</li>
+                <li>Designed the entire body of the system in CorelDRAW, the software used for laser cutting</li>
+                <li>Created the custom battery holder with integrated liquid cooling channels</li>
+                <li>Developed the design for a national-level hackathon, using both liquid and air cooling for the battery pack</li>
             </ul>
         </div>
 
         <div class="card">
             <h3>Technologies Used</h3>
             <div class="tags">
-                <span>ESP32</span><span>IoT Dashboard</span><span>Temperature Sensors</span><span>Battery Management</span>
+                <span>CorelDRAW</span><span>Laser Cutting</span><span>Liquid Cooling</span><span>Air Cooling</span><span>ESP32</span><span>Hackathon</span>
             </div>
         </div>
 
